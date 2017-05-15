@@ -36,7 +36,7 @@ Deploying an AWS Instance using Ansible
 
 #Below will connect to localhost as per stated in the inventory file "hosts" where become is stating to run as sudo
 
-- name: Deploy EC2 Instance
+ (-) name: Deploy EC2 Instance
   hosts: localhost
   become: true
 
@@ -58,6 +58,7 @@ Deploying an AWS Instance using Ansible
         region: us-east-2
         aws_access_key: AKIAI7Z7O2Y45RO5I4ZQ
         aws_secret_key: CiiGbUwWSDyDbgAjg4h+x3KanXwwIHKGVFuZXcEK
+
 24. Save your yaml file
 25. Its time to deploy your instance
 26. On the command line in the directory you created run the following command - ansible-playbook -i hosts arctiq.yml 
